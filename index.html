@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Apex Studios Prop department</title>
+    <link rel="icon" type="image/png" href="apex.png">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Employee login</h1>
+      <form id="redirectForm">
+        <label for="box1">Username:</label>
+        <input type="text" id="box1" required> <br>
+      
+        <label for="box2">Password:</label>
+        <input type="text" id="box2" required> <br>
+      
+        <button type="submit">Submit</button>
+        <p id="message"></p>
+      </form>
+      
+      
+      <script>
+        document.getElementById("redirectForm").addEventListener("submit", function (event) {
+          event.preventDefault();
+      
+          const firstVal = document.getElementById("box1").value.trim().toLowerCase();
+          const secondVal = document.getElementById("box2").value.trim().toLowerCase();
+          const messageEl = document.getElementById("message");
+      
+          if (firstVal === "otonycteris leucophaea" && secondVal === "103709" ) {
+            window.location.href = "/page2.html";
+          } else {
+            if (firstVal === "canis lupus familiaris" && secondVal === "095438" ) {
+            window.location.href = "/page2.html";
+          } else {
+            messageEl.textContent = "Incorrect username or password"; 
+          }
+          }
+        });
+      </script>
+      
+      
+    </main>
+  </body>
+</html>
